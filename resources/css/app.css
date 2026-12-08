@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@plugin "flyonui";
+
+@plugin "flyonui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: oklch(59.6% 0.145 163.225);
+    --color-primary-content: oklch(100% 0 0);
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+[x-cloak] {
+    display: none !important;
+}
